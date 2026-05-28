@@ -1,0 +1,3 @@
+range-per-layer: 10
+amplifier-every-x-layers: 5
+beacon-search-radius: 100

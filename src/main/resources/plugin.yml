@@ -1,0 +1,12 @@
+name: InfiniteBeacon
+version: 1.0
+main: me.iron.infinitebeacon.InfiniteBeacon
+api-version: '1.21.11'
+
+commands:
+  ibeacon:
+    permission: infinitebeacon.admin
+
+permissions:
+  infinitebeacon.admin:
+    default: op
